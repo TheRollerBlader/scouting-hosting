@@ -12,7 +12,7 @@ Comprehensive unit tests covering:
 
 import os
 import sys
-from unittest.mock import MagicMock, patch
+from unittest.mock import MagicMock
 
 # Ensure external DB dependencies are safely mocked for hermetic unit testing
 if "flask_cors" not in sys.modules:

@@ -6,3 +6,5 @@ sys.path.insert(0, os.path.dirname(__file__))
 
 # Import the 'application' variable from your predict.py file
 from predict import application
+
+__all__ = ["application"]
